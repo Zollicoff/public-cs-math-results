@@ -22,4 +22,8 @@ Only applicable components are included. Start with the paper's README to see wh
 
 ## Citation and reuse
 
-Cite the linked paper and identify the exact artifact version using its release tag or commit. Consult the terms in each paper directory before reusing code, proofs, or data. The paper and its supporting materials may have different licenses.
+Cite the linked paper and identify the exact artifact version using its release tag or commit. Each paper's README lists the rights holders and any exceptions to these terms.
+
+- **Software and formal proofs.** The [MIT License](LICENSE) covers original Lean formalizations, research code, verification scripts, and accompanying software documentation unless a file or paper directory specifies different terms. Include the copyright and permission notices in copies or substantial portions of the software.
+- **Papers, figures, and research results.** We use [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) for original material identified as CC BY 4.0 in each release. Give appropriate credit, link the license, and indicate any changes. The MIT license does not cover these materials.
+- **Third-party material.** Datasets, dependencies, and other third-party works retain their own terms. Follow the original provider's license and any notices included with the release.
